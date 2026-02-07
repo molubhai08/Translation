@@ -1,0 +1,7 @@
+sarvamai
+python-dotenv
+langchain-groq
+pyaudio
+pygame
+openai-whisper
+torch

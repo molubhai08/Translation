@@ -1,0 +1,11 @@
+ENGLISH VOICE CHATBOT LOG (WHISPER + SARVAM)
+============================================================
+
+============================================================
+Timestamp: 2026-02-04 03:39:05
+User Input: Hello, how are you?
+AI Response: Hello. I'm just a language model, so I don't have feelings or emotions like humans do, but I'm functioning properly and ready to help with any questions or tasks you have. How can I assist you today?
+Total Time: 19.59s
+STT Time: 0.94s
+TTS Time: 1.84s
+============================================================
